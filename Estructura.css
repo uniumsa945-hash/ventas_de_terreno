@@ -1,0 +1,354 @@
+/* Reset y base */
+body, h1, h2, h3, p, ul, li {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #302a2a;
+    background-color: #4877bd;
+}
+
+/* Encabezado */
+header {
+    background-color: #48ff94a4;
+    color: rgb(255, 255, 255);
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header .logo h1 {
+    font-size: 2rem;
+    margin-bottom: 0.3rem;
+}
+
+header .logo p {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+nav {
+    margin-top: 1rem;
+}
+
+nav a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    margin: 0 0.5rem;
+    padding: 0.4rem 0.8rem;
+    display: inline-block;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: #488058;
+}
+
+/* Portada */
+.portada {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('../img/portada.jpg') no-repeat center center;
+    background-size: cover;
+    color: rgb(255, 255, 255);
+    padding: 4rem 1rem;
+    text-align: center;
+}
+
+.portada-contenido {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 1rem;
+    background-color: rgba(0, 247, 12, 0.8);
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.portada h2 {
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+}
+
+.portada p {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Botones */
+.boton {
+    display: inline-block;
+    background-color: #e73c3c;
+    color: white;
+    padding: 0.7rem 1.5rem;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.boton:hover {
+    transform: translateY(-2px);
+}
+
+/* Secciones generales */
+section {
+    padding: 2rem;
+    margin: 2rem auto;
+    max-width: 900px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+section h2 {
+    color: #5893ffda;
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+    border-bottom: 2px solid #0084ff;
+    padding-bottom: 0.5rem;
+}
+
+/* Características */
+.caracteristicas .detalle {
+    margin-bottom: 1.5rem;
+}
+
+.caracteristicas h3 {
+    color: #347cdb;
+    margin-bottom: 0.5rem;
+}
+
+.caracteristicas ul {
+    list-style-type: none;
+}
+
+.caracteristicas li {
+    margin-bottom: 0.3rem;
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+.caracteristicas li:before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #4cbd42;
+    font-weight: bold;
+}
+
+/* Ventajas */
+.ventajas .ventaja {
+    margin-bottom: 1.5rem;
+}
+
+.ventajas h3 {
+    color: #95ae27;
+    margin-bottom: 0.5rem;
+}
+
+/* Galería */
+.galeria .imagenes {
+    display: block;
+    margin-top: 1rem;
+}
+
+.galeria img {
+    width: 100%;
+    max-width: 280px;
+    margin: 0.5rem;
+    display: inline-block;
+    vertical-align: top;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.03);
+}
+
+/* Ubicación */
+.ubicacion .mapa {
+    width: 100%;
+    max-width: 600px;
+    margin-top: 1rem;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Contacto */
+.contacto .contacto-info {
+    margin-bottom: 1.5rem;
+}
+
+.contacto h3 {
+    color: #3498db;
+    margin-bottom: 0.3rem;
+}
+
+.contacto p {
+    margin-bottom: 0.5rem;
+}
+
+.redes a {
+    display: inline-block;
+    margin-right: 1rem;
+    color: #3498db;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.redes a:hover {
+    text-decoration: underline;
+}
+
+/* Pie de página */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+#galeria img {
+    width: 250px;
+    height: 180px;
+}
+.imagen {
+    display: inline-block;
+    text-align: center;
+    margin: 10px;
+}
+
+.imagen img {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+}
+
+.mapa-container {
+    width: 100%;
+    max-width: 600px;
+    margin: 1.5rem auto;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.mapa-container iframe {
+    width: 100%;
+    height: 400px;
+    border: none;
+}
+
+/* Sección de contacto */
+.contacto {
+    padding: 2.5rem;
+    margin: 2rem auto;
+    max-width: 900px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.contacto h2 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    font-size: 2rem;
+    text-align: center;
+}
+
+.contacto .subtitulo {
+    text-align: center;
+    color: #7f8c8d;
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+}
+
+.contacto-contenedor {
+    display: block;
+    margin-bottom: 2rem;
+}
+
+.contacto-info,
+.contacto-redes {
+    width: 100%;
+    margin-bottom: 2rem;
+}
+
+.contacto-info h3,
+.contacto-redes h3 {
+    color: #3498db;
+    margin-bottom: 1.5rem;
+    font-size: 1.4rem;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 0.5rem;
+}
+
+.info-item,
+.redes-item {
+    display: block;
+    margin-bottom: 1.5rem;
+    padding-left: 2.5rem;
+    position: relative;
+}
+
+.info-item .icono,
+.redes-item .icono {
+    position: absolute;
+    left: 0;
+    font-size: 1.5rem;
+}
+
+.info-item h4,
+.redes-item h4 {
+    color: #2c3e50;
+    margin-bottom: 0.3rem;
+}
+
+.info-item p,
+.redes-item a {
+    color: #7f8c8d;
+    text-decoration: none;
+}
+
+.redes-item a:hover {
+    color: #3498db;
+    text-decoration: underline;
+}
+
+/* Llamado a la acción */
+.contacto-cta {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    margin-top: 2rem;
+}
+
+.contacto-cta h3 {
+    color: #2c3e50;
+    margin-bottom: 0.8rem;
+}
+
+.contacto-cta p {
+    color: #7f8c8d;
+    margin-bottom: 1.5rem;
+}
+
+.contacto-cta .boton {
+    margin: 0 0.5rem;
+    padding: 0.8rem 1.8rem;
+    font-size: 1rem;
+}
+
+.contacto-cta .whatsapp {
+    background-color: hsl(142, 70%, 49%);
+}
+
+.contacto-cta .whatsapp:hover {
+    background-color: hsl(142, 70%, 49%);
+}
